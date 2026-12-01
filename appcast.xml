@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>summonr</title>
+    <link>https://github.com/netmask/summonr_releases</link>
+    <item>
+      <title>summonr 0.7.0</title>
+      <pubDate>Tue, 01 Dec 2026 20:09:39 +0000</pubDate>
+      <link>https://github.com/netmask/summonr_releases/releases/tag/v0.7.0</link>
+      <sparkle:fullReleaseNotesLink>https://github.com/netmask/summonr_releases/releases/tag/v0.7.0</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[
+- **Updates from inside the launcher.** A new version shows as a row on the home view; Enter installs it, Tab shows what is new.
+- **Row numbers.** Hold the shortcut modifier and every row shows its number: cmd-1 to cmd-9 on macOS, ctrl-1 to ctrl-9 on Windows.
+- **A steadier, faster list.** Rows no longer shift while a plugin loads, and old rows leave as soon as the first new result arrives.
+- **Typing during a fetch.** A plugin that is busy no longer drops the text you typed while it worked.
+]]></description>
+      <sparkle:version>0.7.0</sparkle:version>
+      <sparkle:shortVersionString>0.7.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/netmask/summonr_releases/releases/download/v0.7.0/summonr-0.7.0-macos-arm64.zip" sparkle:edSignature="1b+xzdF35H/yovpqJHsV+eSoBofIU8/9y9wWKGQtBO4X7LrJsp08pfDAuPFxGsgNZiFUHLCGnqUal9d7kCsHBQ==" length="15337408" type="application/octet-stream"/>
+    </item>
+  </channel>
+</rss>
