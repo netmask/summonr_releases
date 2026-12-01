@@ -4,6 +4,22 @@
     <title>summonr</title>
     <link>https://github.com/netmask/summonr_releases</link>
     <item>
+      <title>summonr 0.7.1</title>
+      <pubDate>Tue, 01 Dec 2026 21:38:06 +0000</pubDate>
+      <link>https://github.com/netmask/summonr_releases/releases/tag/v0.7.1</link>
+      <sparkle:fullReleaseNotesLink>https://github.com/netmask/summonr_releases/releases/tag/v0.7.1</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[
+- **Snap when you drag.** Dashed guide lines appear while you move the launcher; it snaps to centre and to the top-sixth and top-third lines, with a tap on a Force Touch trackpad.
+- **A better default spot.** With no remembered position, the launcher opens centred under the top sixth of the display.
+- **A real menu-bar icon.** The menu bar shows the three-pane tile from the app icon instead of a blank square.
+- **The summon shortcut can be captured.** Pressing your current shortcut in Settings now records it instead of dismissing the launcher.
+]]></description>
+      <sparkle:version>0.7.1</sparkle:version>
+      <sparkle:shortVersionString>0.7.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://github.com/netmask/summonr_releases/releases/download/v0.7.1/summonr-0.7.1-macos-arm64.zip" sparkle:edSignature="ZhiYtQuGM3CkbKPuqAyO0Pq0+5q7pSBu2yBrbawAgH2+KVx+t525IoUJMWJ/EilM/4wQ/WRVysvncoYdudhzBQ==" length="15348666" type="application/octet-stream"/>
+    </item>
+    <item>
       <title>summonr 0.7.0</title>
       <pubDate>Tue, 01 Dec 2026 20:09:39 +0000</pubDate>
       <link>https://github.com/netmask/summonr_releases/releases/tag/v0.7.0</link>
