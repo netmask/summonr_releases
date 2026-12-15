@@ -2,12 +2,28 @@
 <rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
   <channel>
     <title>summonr</title>
-    <link>https://github.com/netmask/summonr_releases</link>
+    <link>https://releases.summonr.app/releases/</link>
+    <item>
+      <title>summonr 0.8.1</title>
+      <pubDate>Tue, 15 Dec 2026 23:40:11 +0000</pubDate>
+      <link>https://releases.summonr.app/releases/v0.8.1.html</link>
+      <sparkle:fullReleaseNotesLink>https://releases.summonr.app/releases/v0.8.1.html</sparkle:fullReleaseNotesLink>
+      <description><![CDATA[
+- `ask <prompt>` works with Claude, Codex, and Antigravity (`agy`) — automatically picking up whichever CLI is on your PATH
+- Pick a preferred CLI with `[agent] provider = "auto" | "claude" | "codex" | "agy"` in `config.toml` or cycle it in `settings`
+- Target any installed CLI directly with `claude …`, `codex …`, or `agy …`
+- Signed releases, appcasts, and release notes now serve from Cloudflare R2 (`releases.summonr.app`)
+]]></description>
+      <sparkle:version>0.8.1</sparkle:version>
+      <sparkle:shortVersionString>0.8.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
+      <enclosure url="https://releases.summonr.app/v0.8.1/summonr-0.8.1-macos-arm64.zip" sparkle:edSignature="hylmRxelZf1JnMNeq5sNkQGdinoF0SNuXYt+SyaveV/WLyR4OtRrMK77UqX9D5Y4aAlnSElwQtai4Nkwk0wJCQ==" length="14111598" type="application/octet-stream"/>
+    </item>
     <item>
       <title>summonr 0.8.0</title>
       <pubDate>Mon, 14 Dec 2026 06:19:26 +0000</pubDate>
-      <link>https://github.com/netmask/summonr_releases/releases/tag/v0.8.0</link>
-      <sparkle:fullReleaseNotesLink>https://github.com/netmask/summonr_releases/releases/tag/v0.8.0</sparkle:fullReleaseNotesLink>
+      <link>https://releases.summonr.app/releases/v0.8.0.html</link>
+      <sparkle:fullReleaseNotesLink>https://releases.summonr.app/releases/v0.8.0.html</sparkle:fullReleaseNotesLink>
       <description><![CDATA[
 - Skins: a theme can paint images on its surfaces, from a folder in themes/ — the deck skin ships as an example
 - Numbers follow your region's format: 1,234.56, 1.234,56 or 12,34,567 in calculator, convert, currency and settings
@@ -17,7 +33,7 @@
       <sparkle:version>0.8.0</sparkle:version>
       <sparkle:shortVersionString>0.8.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://github.com/netmask/summonr_releases/releases/download/v0.8.0/summonr-0.8.0-macos-arm64.zip" sparkle:edSignature="jcCWvZ0hCCKUS1IVSHaBjEEoZEKhSe8FMClkQNQ+oIh0wGnkIgTFOY77EqlxysqlHgLpB7SDqSNlD2xrBnXLCg==" length="14097722" type="application/octet-stream"/>
+      <enclosure url="https://releases.summonr.app/v0.8.0/summonr-0.8.0-macos-arm64.zip" sparkle:edSignature="jcCWvZ0hCCKUS1IVSHaBjEEoZEKhSe8FMClkQNQ+oIh0wGnkIgTFOY77EqlxysqlHgLpB7SDqSNlD2xrBnXLCg==" length="14097722" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
