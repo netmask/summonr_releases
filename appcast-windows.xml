@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+  <channel>
+    <title>summonr</title>
+    <link>https://releases.summonr.app/releases/</link>
+    <item>
+      <title>summonr 0.9.2</title>
+      <pubDate>Mon, 28 Dec 2026 21:35:20 +0000</pubDate>
+      <sparkle:version>0.9.2</sparkle:version>
+      <sparkle:shortVersionString>0.9.2</sparkle:shortVersionString>
+      <sparkle:releaseNotesLink>https://releases.summonr.app/releases/v0.9.2.html</sparkle:releaseNotesLink>
+      <description><![CDATA[
+- Windows catches up from 0.8.1: dragging the launcher shows guide lines and snaps it into place.
+- Save a Markdown note with `note book train tickets`, or start a countdown with `timer 15m pasta`.
+- Loo and Deck come built in on every platform. Type `theme` to switch.
+- On Mac, when macOS keeps summonr from reading Chrome's profiles, `ch` says so and opens the Privacy settings.
+]]></description>
+      <enclosure url="https://releases.summonr.app/v0.9.2/summonr-setup-0.9.2.exe"
+                 sparkle:os="windows"
+                 sparkle:installerArguments="/SILENT /SP- /NOCANCEL /SUPPRESSMSGBOXES"
+                 sparkle:edSignature="eSS4Omft+yVdZ93h+XGPMXVoy9/Q49Casa9jLZ19z+uXr2z2BoY8xb7zcApDO6MV5B5QTTn0rSrXgUBvrW0qCA=="
+                 length="10252341"
+                 type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
